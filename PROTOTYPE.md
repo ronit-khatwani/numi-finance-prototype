@@ -1,0 +1,3 @@
+# Independent finance UX concept
+
+Run `npm install` then `npm run start` or `npm run web`. Sample data only. Features: balance, filtered transaction activity, savings goal, explicit approval/dismissal of simulated transfer. Approval updates both balances once. No real banking or AI integration. Manual checks: approve once, verify goal and balance, filter activity, reload to reset. Not affiliated with Numi. Runtime testing pending.
